@@ -1,0 +1,302 @@
+{
+    "id": "b3bffcb9-c2ee-4e28-866b-659612872b78",
+    "modelName": "GMProject",
+    "mvc": "1.0",
+    "IsDnDProject": false,
+    "configs": [
+        
+    ],
+    "option_ecma": false,
+    "parentProject": {
+        "id": "ac723cec-a807-49fc-a1ba-a7e986ff4f08",
+        "modelName": "GMProjectParent",
+        "mvc": "1.0",
+        "alteredResources": [
+            {
+                "Key": "ed6a955d-5826-4f98-a450-10b414266c27",
+                "Value": {
+                    "configDeltas": [
+                        "inherited"
+                    ],
+                    "id": "f956c0a6-f656-401b-997a-ffd257f21c5a",
+                    "resourcePath": "options\\main\\options_main.yy",
+                    "resourceType": "GMMainOptions"
+                }
+            }
+        ],
+        "hiddenResources": [
+            
+        ],
+        "projectPath": "${base_project}"
+    },
+    "resources": [
+        {
+            "Key": "0d3237cc-c0c9-433c-888f-d6e958107b04",
+            "Value": {
+                "id": "70534c99-3fa8-4400-8e81-2190b0969dd0",
+                "resourcePath": "views\\0d3237cc-c0c9-433c-888f-d6e958107b04.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "234cec61-4108-4e97-adde-275d57482a0e",
+            "Value": {
+                "id": "f9bd8a47-2ad5-4aed-8ab6-34c866ed9aa7",
+                "resourcePath": "views\\234cec61-4108-4e97-adde-275d57482a0e.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "2bcd5fe3-ad8b-4c1f-b97c-e8f2b69e3e67",
+            "Value": {
+                "id": "382f2695-e4b1-4d6f-b7df-acf9b40b4fb8",
+                "resourcePath": "sprites\\sprite1\\sprite1.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "3f789c77-6e2e-4dfd-ac51-c659bda21bf9",
+            "Value": {
+                "id": "c201adb4-731d-47b1-b448-7f66b49d0126",
+                "resourcePath": "views\\3f789c77-6e2e-4dfd-ac51-c659bda21bf9.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "4728dfd3-99ac-4423-960e-1932b9ebfb10",
+            "Value": {
+                "id": "a7267877-8871-4fe7-850f-4fcd9055fef3",
+                "resourcePath": "sprites\\sprite4\\sprite4.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "57120374-eed6-4799-afa1-f6fe9b2bce94",
+            "Value": {
+                "id": "1c15e1cd-f14a-42c9-9170-91807fed1685",
+                "resourcePath": "views\\57120374-eed6-4799-afa1-f6fe9b2bce94.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "59d9a9a9-908c-409e-99d9-5eb351874777",
+            "Value": {
+                "id": "d749989a-2847-4ab5-9e12-afc23263b00d",
+                "resourcePath": "views\\59d9a9a9-908c-409e-99d9-5eb351874777.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "5aaf4a60-1bcd-48eb-98ae-2490981750d9",
+            "Value": {
+                "id": "c271aa83-65f6-4620-bb45-414c15932031",
+                "resourcePath": "objects\\controller\\controller.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "63c65f44-ffb7-44ce-8e99-01475b364cf0",
+            "Value": {
+                "id": "0c6b824c-180e-4bf1-a600-cd42548d9732",
+                "resourcePath": "views\\63c65f44-ffb7-44ce-8e99-01475b364cf0.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "721c07ef-0193-47cf-accd-9299fa04e922",
+            "Value": {
+                "id": "ed003b4c-94b1-49d8-8673-56653f27555d",
+                "resourcePath": "views\\721c07ef-0193-47cf-accd-9299fa04e922.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "735220ac-29b9-4c0d-ba49-4eb2d63922d4",
+            "Value": {
+                "id": "30e6e162-afaa-4a66-aae1-a8afff1a8837",
+                "resourcePath": "sprites\\sprite5\\sprite5.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "73b64a4a-2c3d-445d-9af3-c13e09e7a32f",
+            "Value": {
+                "id": "01136d6e-4419-4af2-93af-c284ec5064da",
+                "resourcePath": "views\\73b64a4a-2c3d-445d-9af3-c13e09e7a32f.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "75ac291e-7061-4bcb-8e8a-3b3545332d41",
+            "Value": {
+                "id": "bdef750b-b2cd-4bf0-8e55-ae6f2e05b67e",
+                "resourcePath": "options\\html5\\options_html5.yy",
+                "resourceType": "GMHtml5Options"
+            }
+        },
+        {
+            "Key": "78327959-59f2-4415-bd3d-f6934af0128b",
+            "Value": {
+                "id": "28222bf7-d31f-4796-b4e0-835ec09897ab",
+                "resourcePath": "sprites\\sprite3\\sprite3.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "7c3489d0-4838-4607-a84b-85fce764c961",
+            "Value": {
+                "id": "d03047bf-c5bf-400f-976b-629c5235d7b0",
+                "resourcePath": "views\\7c3489d0-4838-4607-a84b-85fce764c961.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "7fb52da7-522f-4fa2-a5d8-1fcca5f38872",
+            "Value": {
+                "id": "31b62455-68d4-46cc-93fe-317ac07fa1ef",
+                "resourcePath": "views\\7fb52da7-522f-4fa2-a5d8-1fcca5f38872.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "8427047f-9ef8-4c77-89f3-9c20623d07b6",
+            "Value": {
+                "id": "7a9ff8ce-e091-40e3-8bab-8eb48e4c5022",
+                "resourcePath": "options\\ios\\options_ios.yy",
+                "resourceType": "GMiOSOptions"
+            }
+        },
+        {
+            "Key": "8adb614c-ed05-45f3-8058-bbae67fab2be",
+            "Value": {
+                "id": "df3170a4-ff4d-408a-a046-1b050357cdfa",
+                "resourcePath": "objects\\Restart\\Restart.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "908624f0-d321-40c0-8c6f-527a1d1cb703",
+            "Value": {
+                "id": "50ef3bce-9af5-47f5-965b-86b39389e7b2",
+                "resourcePath": "rooms\\room0\\room0.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "93566aad-c3b3-48a9-8fa7-9c5ee19f74ac",
+            "Value": {
+                "id": "12d6ef16-a243-4ebb-a3ad-b8f214a3af1d",
+                "resourcePath": "options\\tvos\\options_tvos.yy",
+                "resourceType": "GMtvOSOptions"
+            }
+        },
+        {
+            "Key": "95e50238-eac1-4450-b265-d6360ba00e53",
+            "Value": {
+                "id": "b43955be-b947-4c6c-9455-e98193357140",
+                "resourcePath": "objects\\borders\\borders.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "a9188620-a624-4a5a-83ae-a1b53faf038b",
+            "Value": {
+                "id": "064dcbc3-9ff4-4f8a-9935-f887a7531253",
+                "resourcePath": "options\\linux\\options_linux.yy",
+                "resourceType": "GMLinuxOptions"
+            }
+        },
+        {
+            "Key": "c00ee154-2d12-471f-9641-a49f3527769a",
+            "Value": {
+                "id": "6043ef35-02a1-4782-957e-29ed16c97bf2",
+                "resourcePath": "views\\c00ee154-2d12-471f-9641-a49f3527769a.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "c6ce4aff-6f73-434a-acaf-a87ce9340065",
+            "Value": {
+                "id": "2505371b-af93-48a6-a238-d5502c984954",
+                "resourcePath": "views\\c6ce4aff-6f73-434a-acaf-a87ce9340065.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "cc98d028-7bdd-4680-85f3-c87a7baa481e",
+            "Value": {
+                "id": "357d49ed-f2e9-47ec-9076-44625eee316b",
+                "resourcePath": "options\\windows\\options_windows.yy",
+                "resourceType": "GMWindowsOptions"
+            }
+        },
+        {
+            "Key": "d45b8ac7-cb06-4da2-a47e-6ac459a9696a",
+            "Value": {
+                "id": "4843be27-5221-4292-9d8e-f506b696c1d4",
+                "resourcePath": "views\\d45b8ac7-cb06-4da2-a47e-6ac459a9696a.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "d876e7e3-39dd-4302-865b-f41541087aad",
+            "Value": {
+                "id": "9eaeb394-d97f-439e-bd5e-e55479f3e44e",
+                "resourcePath": "views\\d876e7e3-39dd-4302-865b-f41541087aad.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "dde1b49f-28c4-44d9-b149-504f6f8c2066",
+            "Value": {
+                "id": "a6b8894b-ad40-477c-98aa-1421ed413a5c",
+                "resourcePath": "sprites\\sprite0\\sprite0.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "e42bf5cc-3f46-4d67-a6d0-a4885a11ac3f",
+            "Value": {
+                "id": "4512c1a9-eead-431d-87fb-24802af358d3",
+                "resourcePath": "options\\android\\options_android.yy",
+                "resourceType": "GMAndroidOptions"
+            }
+        },
+        {
+            "Key": "e5380a55-b687-4290-9784-044bd5451ed5",
+            "Value": {
+                "id": "82c3ec25-58d2-4706-908d-0da954f2a34c",
+                "resourcePath": "views\\e5380a55-b687-4290-9784-044bd5451ed5.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "e5556b93-79ff-4447-b473-8a75fe1a3060",
+            "Value": {
+                "id": "ca3a3d0c-ecbf-4eb0-b973-08fa176b5f04",
+                "resourcePath": "views\\e5556b93-79ff-4447-b473-8a75fe1a3060.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "f21b4edf-089b-45fe-92a8-8b16f445d9f5",
+            "Value": {
+                "id": "6209d956-7fac-45d8-8a45-30c89a0d97a9",
+                "resourcePath": "sounds\\sound0\\sound0.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "f418569b-3bdd-4706-a0e4-364317f54032",
+            "Value": {
+                "id": "99732936-8395-49ca-8127-716c09b0a66d",
+                "resourcePath": "options\\mac\\options_mac.yy",
+                "resourceType": "GMMacOptions"
+            }
+        }
+    ],
+    "script_order": [
+        
+    ],
+    "tutorial": ""
+}
